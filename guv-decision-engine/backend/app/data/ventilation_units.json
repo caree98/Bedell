@@ -1,0 +1,66 @@
+{
+  "version": "2024-01",
+  "disclaimer": "Planning airflow values from manufacturer spec sheets. Final sizing requires field measurement of the installed unit. This catalog does not constitute a product recommendation.",
+  "units": [
+    {
+      "id": "carrier_39ma_ahu_8000",
+      "manufacturer": "Carrier",
+      "model": "39MA-08 Air Handler (8,000 m^3/h rated supply)",
+      "type": "ahu",
+      "supply_airflow_m3_per_h": 8000.0,
+      "outdoor_air_fraction": 0.20,
+      "efficiency_notes": "Modulating hot-gas reheat; field-adjustable OA damper. OA fraction at minimum setting.",
+      "source": "Carrier 39MA product datasheet, 2023"
+    },
+    {
+      "id": "trane_htc_tcee_ahu",
+      "manufacturer": "Trane",
+      "model": "HTC/TCEE Modular Air Handler (12,000 m^3/h)",
+      "type": "ahu",
+      "supply_airflow_m3_per_h": 12000.0,
+      "outdoor_air_fraction": 0.15,
+      "efficiency_notes": "Typical 15% OA at ASHRAE 62.1 default for office applications.",
+      "source": "Trane HTC/TCEE datasheet, 2024"
+    },
+    {
+      "id": "daikin_mods_erv",
+      "manufacturer": "Daikin",
+      "model": "MODS Energy Recovery Ventilator (3,500 m^3/h)",
+      "type": "erv",
+      "supply_airflow_m3_per_h": 3500.0,
+      "outdoor_air_fraction": 1.00,
+      "efficiency_notes": "ERV with sensible + latent recovery. 100% OA, no recirculation.",
+      "source": "Daikin MODS ERV datasheet, 2024"
+    },
+    {
+      "id": "lg_erv_hrv_mini",
+      "manufacturer": "LG",
+      "model": "ERV Mini (1,200 m^3/h)",
+      "type": "erv",
+      "supply_airflow_m3_per_h": 1200.0,
+      "outdoor_air_fraction": 1.00,
+      "efficiency_notes": "Compact ERV; 100% OA. Suitable for single-room or small-suite retrofits.",
+      "source": "LG ERV Mini datasheet, 2023"
+    },
+    {
+      "id": "lennox_doas_25ton",
+      "manufacturer": "Lennox",
+      "model": "DOAS Unit, 25-ton class (~10,500 m^3/h)",
+      "type": "doas",
+      "supply_airflow_m3_per_h": 10500.0,
+      "outdoor_air_fraction": 1.00,
+      "efficiency_notes": "Dedicated outdoor air system; 100% OA by design. Used in ASHRAE 62.1 applications.",
+      "source": "Lennox DOAS unit datasheet, 2024"
+    },
+    {
+      "id": "carrier_rooftop_50tc",
+      "manufacturer": "Carrier",
+      "model": "50TC Rooftop Unit, 25-ton (~8,500 m^3/h)",
+      "type": "rooftop",
+      "supply_airflow_m3_per_h": 8500.0,
+      "outdoor_air_fraction": 0.25,
+      "efficiency_notes": "Packaged rooftop with economizer. OA fraction at minimum damper position; rises with economizer.",
+      "source": "Carrier 50TC datasheet, 2024"
+    }
+  ]
+}

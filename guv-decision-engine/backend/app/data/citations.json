@@ -1,0 +1,186 @@
+{
+  "version": "2024-01",
+  "disclaimer": "Citation database is a curated, evolving set. Every claim in the fixture catalog points to a row in this list. If a citation is missing, the claim should not be relied upon.",
+  "citations": [
+    {
+      "id": "buonanno_2020",
+      "type": "paper",
+      "authors": "Buonanno, M.; Welch, D.; Shabanov, V.",
+      "title": "Far-UVC light (222 nm) efficiently and safely inactivates airborne human coronaviruses",
+      "venue": "Journal of Photochemistry and Photobiology B: Biology",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.jphotobiol.2020.111852",
+      "notes": "Foundational paper on 222 nm susceptibility of HCoV-229E and SARS-CoV-2 surrogates; supplies the k_222 constants used by this engine."
+    },
+    {
+      "id": "buonanno_2023",
+      "type": "paper",
+      "authors": "Buonanno, M.; et al.",
+      "title": "Far-UVC light at 222 nm disrupts the infectivity of SARS-CoV-2 and other human coronaviruses in a room-sized chamber",
+      "venue": "Nature Communications",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s41467-023-39436-4",
+      "notes": "Room-scale validation of 222 nm at sub-TLV irradiance. Supports the breathing-zone irradiance planning values used in this engine."
+    },
+    {
+      "id": "lytle_sagripanti_2005",
+      "type": "paper",
+      "authors": "Lytle, C. D.; Sagripanti, J.-L.",
+      "title": "Predicted inactivation of viruses of relevance to biodefense by solar radiation",
+      "venue": "Applied and Environmental Microbiology",
+      "year": 2005,
+      "url": "https://doi.org/10.1128/AEM.71.11.7570-7574.2005",
+      "notes": "Source of k_254 constants for several respiratory pathogens."
+    },
+    {
+      "id": "icnirp_2023",
+      "type": "standard",
+      "authors": "ICNIRP",
+      "title": "ICNIRP guidelines on limits of exposure to ultraviolet radiation of wavelengths between 180 nm and 400 nm (incoherent optical radiation)",
+      "venue": "Health Physics",
+      "year": 2023,
+      "url": "https://www.icnirp.org/cms/upload/publications/ICNIRP_UV_Guidelines_180_400nm.pdf",
+      "notes": "Source of the 22 mJ/cm^2 8-hour TLV for 222 nm used by this engine."
+    },
+    {
+      "id": "acgih_2024",
+      "type": "standard",
+      "authors": "ACGIH",
+      "title": "Threshold Limit Values for Chemical Substances and Physical Agents; Ultraviolet Radiation",
+      "venue": "ACGIH TLV booklet",
+      "year": 2024,
+      "url": "https://www.acgih.org/",
+      "notes": "Source of the 6 mJ/cm^2 8-h eye TLV and 10 mJ/cm^2 8-h skin TLV for 254 nm."
+    },
+    {
+      "id": "niosh_2009",
+      "type": "guidance",
+      "authors": "Centers for Disease Control and Prevention / NIOSH",
+      "title": "Environmental Control for Tuberculosis: Basic Upper-Room Ultraviolet Germicidal Irradiation Guidelines",
+      "venue": "DHHS (NIOSH) Publication No. 2009-105",
+      "year": 2009,
+      "url": "https://www.cdc.gov/niosh/docs/2009-105/",
+      "notes": "Source of the 0.05 mW/cm^2 upper-zone planning irradiance and the 0.20 mixing factor used by this engine."
+    },
+    {
+      "id": "first_et_al_2007",
+      "type": "paper",
+      "authors": "First, M.; Rudnick, S. N.; Banahan, K. F.; Vincent, R. L.; Brickner, P. W.",
+      "title": "Fundamental factors affecting upper-room ultraviolet germicidal irradiation — part I. Experimental",
+      "venue": "Journal of Occupational and Environmental Hygiene",
+      "year": 2007,
+      "url": "https://doi.org/10.1080/15459620701271685",
+      "notes": "Empirical basis for the 0.20 mixing factor and equivalent-ACH form for upper-room 254 nm."
+    },
+    {
+      "id": "ies_rp_44_23",
+      "type": "standard",
+      "authors": "Illuminating Engineering Society",
+      "title": "IES RP-44-23: Lighting for Germicidal Ultraviolet (GUV) and Far-UVC Radiation Disinfection in Occupied Spaces",
+      "venue": "IES Recommended Practice",
+      "year": 2023,
+      "url": "https://www.ies.org/",
+      "notes": "Source of breathing-zone irradiance planning values for far-UVC 222 nm."
+    },
+    {
+      "id": "ashrae_241",
+      "type": "standard",
+      "authors": "ASHRAE",
+      "title": "ANSI/ASHRAE Standard 241-2023: Control of Infectious Aerosols",
+      "venue": "ASHRAE",
+      "year": 2023,
+      "url": "https://www.ashrae.org/",
+      "notes": "Reference for equivalent clean-air delivery rate (eCADR) and the equivalent-ACH approach to layered controls."
+    },
+    {
+      "id": "ul_8803",
+      "type": "standard",
+      "authors": "UL",
+      "title": "UL 8803: Ultraviolet (UV) Germicidal Equipment and Systems",
+      "venue": "UL",
+      "year": 2024,
+      "url": "https://www.ul.com/",
+      "notes": "Product safety standard for in-duct UV-C fixtures; source of the 0.30 coupling efficiency planning value."
+    },
+    {
+      "id": "riley_nardell_1989",
+      "type": "paper",
+      "authors": "Riley, R. L.; Nardell, E. A.",
+      "title": "Clearing the air: the theory and application of ultraviolet air disinfection",
+      "venue": "American Review of Respiratory Disease",
+      "year": 1989,
+      "url": "https://doi.org/10.1164/ajrccm/139.5.1286",
+      "notes": "Source of the upper-room 254 nm equivalent-ACH approach and TB susceptibility values."
+    },
+    {
+      "id": "kujundzic_2006",
+      "type": "paper",
+      "authors": "Kujundzic, E.; Mathews, K. L.; Christensen, C. J.; Hernandez, M.",
+      "title": "UV-C air recirculation in HVAC systems: impact on infectious aerosol transmission",
+      "venue": "ASHRAE RP-1503",
+      "year": 2006,
+      "url": "https://www.ashrae.org/technical-resources/research",
+      "notes": "Empirical basis for in-duct dose-per-pass and coupling efficiency."
+    },
+    {
+      "id": "philips_tuv_30w",
+      "type": "datasheet",
+      "authors": "Signify (Philips)",
+      "title": "TUV 30W 1SL/25 low-pressure mercury lamp datasheet",
+      "venue": "Philips Lighting",
+      "year": 2024,
+      "url": "https://www.signify.com/",
+      "notes": "Source of 9 W UV-C output for upper-room 254 nm planning."
+    },
+    {
+      "id": "ushio_care222_datasheet",
+      "type": "datasheet",
+      "authors": "Ushio",
+      "title": "Care222 filtered KrCl excimer lamp module datasheet",
+      "venue": "Ushio",
+      "year": 2024,
+      "url": "https://www.ushio.com/",
+      "notes": "Product datasheet for the B1X222 far-UVC module used in this catalog."
+    },
+    {
+      "id": "healthe_datasheet_2023",
+      "type": "datasheet",
+      "authors": "Healthe",
+      "title": "Far-UVC 222 nm downlight product literature",
+      "venue": "Healthe",
+      "year": 2023,
+      "url": "https://www.healthe.com/",
+      "notes": "Product datasheet for the Healthe far-UVC downlight used in this catalog."
+    },
+    {
+      "id": "atlantic_uv_datasheet_2024",
+      "type": "datasheet",
+      "authors": "Atlantic Ultraviolet",
+      "title": "Sani-Ray SM-30-2L upper-room fixture datasheet",
+      "venue": "Atlantic Ultraviolet",
+      "year": 2024,
+      "url": "https://www.atlanticuv.com/",
+      "notes": "Product datasheet for the Sani-Ray upper-room fixture used in this catalog."
+    },
+    {
+      "id": "light_progress_datasheet_2024",
+      "type": "datasheet",
+      "authors": "Light Progress",
+      "title": "DUCT-PRO-2 in-duct UV-C fixture datasheet",
+      "venue": "Light Progress",
+      "year": 2024,
+      "url": "https://www.lightprogress.com/",
+      "notes": "Product datasheet for the DUCT-PRO-2 used in this catalog."
+    },
+    {
+      "id": "xenex_datasheet_2024",
+      "type": "datasheet",
+      "authors": "Xenex",
+      "title": "LightStrike pulsed-xenon robot datasheet",
+      "venue": "Xenex Disinfection Services",
+      "year": 2024,
+      "url": "https://www.xenex.com/",
+      "notes": "Product datasheet for the Xenex LightStrike used in this catalog. Unoccupied-room use only."
+    }
+  ]
+}

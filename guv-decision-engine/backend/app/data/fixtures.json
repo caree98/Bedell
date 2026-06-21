@@ -1,0 +1,160 @@
+{
+  "version": "2024-01",
+  "disclaimer": "Planning values for screening only. Final designs require independent photometry under IES LM-92 or equivalent. This catalog does not constitute a product recommendation.",
+  "fixtures": [
+    {
+      "id": "ushio_b1x222",
+      "manufacturer": "Ushio",
+      "model": "B1X222 (Care222 filtered KrCl excimer)",
+      "category": "far_uvc_222",
+      "wavelength_nm_low": 222,
+      "wavelength_nm_high": 222,
+      "electrical_input_W": 60.0,
+      "uv_c_output_W": 12.0,
+      "irradiance_at_2m_mWcm2": 0.0005,
+      "coverage_area_m2": 12.0,
+      "claimed_log_reduction_h": 1.7,
+      "claimed_applications": ["occupied room", "upper air"],
+      "fixture_citations": [
+        {"citation_id": "ushio_care222_datasheet", "role": "datasheet"},
+        {"citation_id": "buonanno_2023", "role": "performance"},
+        {"citation_id": "icnirp_2023", "role": "safety"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_h",
+          "value": 1.7,
+          "conditions": "40 m^2 office, 8 h occupancy, ICNIRP-compliant irradiance",
+          "citation_id": "buonanno_2023"
+        }
+      ]
+    },
+    {
+      "id": "healthe_far_uvc_222",
+      "manufacturer": "Healthe",
+      "model": "Far-UVC 222 nm downlight",
+      "category": "far_uvc_222",
+      "wavelength_nm_low": 222,
+      "wavelength_nm_high": 222,
+      "electrical_input_W": 40.0,
+      "uv_c_output_W": 8.0,
+      "irradiance_at_2m_mWcm2": 0.0004,
+      "coverage_area_m2": 10.0,
+      "claimed_log_reduction_h": 1.5,
+      "claimed_applications": ["occupied room"],
+      "fixture_citations": [
+        {"citation_id": "healthe_datasheet_2023", "role": "datasheet"},
+        {"citation_id": "ies_rp_44_23", "role": "performance"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_h",
+          "value": 1.5,
+          "conditions": "single-room deployment; field measurement at 1.7 m",
+          "citation_id": "ies_rp_44_23"
+        }
+      ]
+    },
+    {
+      "id": "philips_tuv_30w_upper",
+      "manufacturer": "Philips (Signify)",
+      "model": "TUV 30W 1SL/25 (upper-room luminaire)",
+      "category": "upper_room_254",
+      "wavelength_nm_low": 254,
+      "wavelength_nm_high": 254,
+      "electrical_input_W": 30.0,
+      "uv_c_output_W": 9.0,
+      "avg_upper_irradiance_mWcm2": 0.05,
+      "coverage_area_m2": 22.0,
+      "claimed_log_reduction_h": 1.5,
+      "claimed_applications": ["upper-room 254 nm with louvered fixture"],
+      "fixture_citations": [
+        {"citation_id": "philips_tuv_30w", "role": "datasheet"},
+        {"citation_id": "niosh_2009", "role": "performance"},
+        {"citation_id": "acgih_2024", "role": "safety"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_h",
+          "value": 1.5,
+          "conditions": "well-mixed room, 22 m^2 coverage per luminaire, louvered fixture",
+          "citation_id": "niosh_2009"
+        }
+      ]
+    },
+    {
+      "id": "atlantic_ultraviolet_sani_ray",
+      "manufacturer": "Atlantic Ultraviolet",
+      "model": "Sani-Ray upper-room fixture (SM-30-2L)",
+      "category": "upper_room_254",
+      "wavelength_nm_low": 254,
+      "wavelength_nm_high": 254,
+      "electrical_input_W": 60.0,
+      "uv_c_output_W": 18.0,
+      "avg_upper_irradiance_mWcm2": 0.08,
+      "coverage_area_m2": 25.0,
+      "claimed_log_reduction_h": 2.0,
+      "claimed_applications": ["upper-room 254 nm"],
+      "fixture_citations": [
+        {"citation_id": "atlantic_uv_datasheet_2024", "role": "datasheet"},
+        {"citation_id": "riley_nardell_1989", "role": "performance"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_h",
+          "value": 2.0,
+          "conditions": "well-mixed room, 25 m^2 coverage, 2-lamp louvered fixture",
+          "citation_id": "riley_nardell_1989"
+        }
+      ]
+    },
+    {
+      "id": "light_progress_duct_pro",
+      "manufacturer": "Light Progress",
+      "model": "DUCT-PRO-2 (in-duct 254 nm)",
+      "category": "in_duct_254",
+      "wavelength_nm_low": 254,
+      "wavelength_nm_high": 254,
+      "electrical_input_W": 40.0,
+      "uv_c_output_W": 8.0,
+      "duct_cross_section_m2": 0.20,
+      "t_residence_s": 2.0,
+      "claimed_log_reduction_pass": 0.5,
+      "claimed_applications": ["AHU-mounted airstream disinfection"],
+      "fixture_citations": [
+        {"citation_id": "light_progress_datasheet_2024", "role": "datasheet"},
+        {"citation_id": "ul_8803", "role": "safety"},
+        {"citation_id": "kujundzic_2006", "role": "performance"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_pass",
+          "value": 0.5,
+          "conditions": "0.20 m^3 section, 2 s residence, SARS-CoV-2 surrogate",
+          "citation_id": "kujundzic_2006"
+        }
+      ]
+    },
+    {
+      "id": "xenex_robot",
+      "manufacturer": "Xenex",
+      "model": "LightStrike (pulsed xenon, unoccupied room)",
+      "category": "pulsed_xenon_unoccupied",
+      "wavelength_nm_low": 200,
+      "wavelength_nm_high": 320,
+      "claimed_log_reduction_h": 4.0,
+      "claimed_applications": ["terminal room disinfection (unoccupied only)"],
+      "fixture_citations": [
+        {"citation_id": "xenex_datasheet_2024", "role": "datasheet"}
+      ],
+      "claims": [
+        {
+          "metric": "log_reduction_h",
+          "value": 4.0,
+          "conditions": "5-minute cycle, unoccupied room, surface + air",
+          "citation_id": "xenex_datasheet_2024"
+        }
+      ]
+    }
+  ]
+}
